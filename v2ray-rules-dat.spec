@@ -1,5 +1,5 @@
 %global forgeurl  https://github.com/Loyalsoldier/v2ray-rules-dat
-%global tag       202611132203
+%global tag       202611202204
 Version:          %{tag}
 
 %forgemeta
